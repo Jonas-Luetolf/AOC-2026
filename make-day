@@ -1,0 +1,10 @@
+#! /bin/sh
+
+mkdir $(date +"%d-%m")
+cd $(date +"%d-%m")
+
+ln -s ../utils/ utils
+cp "../templates/day_xx.py" day_$(date +"%d").py
+
+touch test_inp.txt
+touch inp.txt
