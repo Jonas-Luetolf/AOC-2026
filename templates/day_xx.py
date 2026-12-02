@@ -10,7 +10,7 @@ def part1(inp_lines:list) -> str:
 def part2(inp_lines:list) -> str:
     pass
 
-inp = read_lines(INPUT_FILE)
+inp = read_inp(INPUT_FILE)
 
 print(f"Part1: {part1(inp)}")
 print(f"Part2: {part2(inp)}")
